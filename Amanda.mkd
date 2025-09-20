@@ -1,0 +1,33 @@
+
+
+### Fornecer Exemplos
+ - se não inserir os exemplos, ele vai tentar inserir nos padrões de treinamento dele.
+
+ ### dividir tarefas muito grande
+
+ ### Evite ambiguidade
+ - não use termos genéricos, entenda daqui o que você está falando.
+ - Ela depende de contexto, então insira-o.
+
+ #### Relacionado ao Contexto
+  ##### Indique o código relevante
+- Contexto, contexto e mais contexto.
+
+### Siga boas práticas
+
+## ATENÇÃO SEMPRE! VOCÊ É O RESPONSÁVEL PELO SEU CÓDIGO!
+
+## Os modos de uso
+1. Ask
+2. Edit
+3. Agent
+
+### Edit
+- Pode-se criar instruções constomizadas (preset)
+  `copilot-instuctions.md`
+
+### Agent
+- O modo mais poderoso
+- O copilot planeha as etapas de forma autonoma seleciona os arquivos corretos, executa ferramentas ou comandos de terminal e itera nas edições de códigos até que a tarefa seja concluída.
+- Recebe a maior quantidade de contextos.
+- Usar o agente + git

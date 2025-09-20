@@ -1,0 +1,31 @@
+# Autocomplet
+
+## Agenda
+- MCP e agentes locais (total relação com CONTEXTO)
+- Personalização e Fine-Tuning para times
+
+## Abertura - O que mudou no copilot
+- reatoração, testes, documentação, explicação de código legado.
+- produtividade, qualidade e onboarding(criação da documentação adequada)
+
+## Conversando com o código
+2. Apontar pontos frágeis (complexidade, acoplamento, duplicação)
+3. gerar testes unitários
+4. propor refatoração 
+5. investigar bugs a partir de logs/stack
+
+### Contexto de uso
+
+### O que é um MCP
+- Protocolo de comunicação entre LLMs e sistemas externos
+- Gereciamento de contexto persistente e eficiente
+- Padronização de interfaces entre modelos e ferramentas
+- Framework para construção de agentes inteligentes
+  Consigo colocar gira, git, BD, figma...
+
+#### MCP e Agentes Locais
+Ideia central
+  Protocolos e integrações que permitem ao "assisente" acessar contexto extra(docs internos, padrões do time, checklists) e executar ações no ambiente( rodar scripts, chegarlogs invocar linters)
+  pedir para gerar arquitetura em codigo mymeird
+
+dá-se pra criar arquiteturas para que ele crie isure de froma rapida

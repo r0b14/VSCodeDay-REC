@@ -1,0 +1,31 @@
+
+## Segurança e privacidade
+- Criptografia do código (criptografa até chegar na internet, dps discriptografa)
+- Filtros de privacidade
+
+# Demo
+
+aka.ms/vscode-dev-days/recife/workshop
+
+### De começo
+para que você entenda bem algumas atvs, use o /help mesmo.
+
+@workspace /explain - explique-me sobre essa aplicação.
+
+CTRL + I - agente naquela linha
+
+### O que não quero esquecer nem que o copilot esqueça
+- padroes de codifica
+- pa   arquitete
+
+#### Solução - instructions files
+  ele sempre vai enviar o meu comando + o instruction file para a cloud
+    engrenagem -> instructions -> .github/instuctions (apenas para o workspace atual)
+  
+  ##### Escopo
+  instructions
+      view-copilot-instructions
+  
+  ### prompts
+
+  podemos salvar prompts (name.prompts.md) e podemos executar e ele faz tudo

@@ -1,0 +1,7 @@
+{
+  "servers": {
+    "github-mcp" : {
+      "type": "http"
+    }
+  }
+}
